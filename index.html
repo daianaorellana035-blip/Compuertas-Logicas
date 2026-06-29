@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compuertas Lógicas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#07142a;
+color:white;
+}
+
+header{
+height:100vh;
+background:linear-gradient(135deg,#0048ff,#00d4ff,#5f27cd);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:65px;
+}
+
+header p{
+font-size:22px;
+margin-top:15px;
+max-width:800px;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:white;
+color:#0048ff;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:80px 10%;
+}
+
+.titulo{
+font-size:40px;
+margin-bottom:40px;
+text-align:center;
+color:#00d4ff;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#10294f;
+padding:30px;
+border-radius:20px;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#173d73;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:28px;
+color:#00e5ff;
+}
+
+.info{
+background:#0b2040;
+padding:40px;
+border-radius:20px;
+line-height:1.9;
+font-size:18px;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+table{
+width:100%;
+margin-top:30px;
+border-collapse:collapse;
+}
+
+th,td{
+padding:15px;
+text-align:center;
+border:1px solid rgba(255,255,255,.2);
+}
+
+th{
+background:#00a8ff;
+}
+
+tr:nth-child(even){
+background:#16345d;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#05101f;
+margin-top:60px;
+}
+
+footer p{
+opacity:.8;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div>
+
+<h1>Compuertas Lógicas</h1>
+
+<p>
+Las compuertas lógicas son la base de la electrónica digital y permiten que computadoras,
+celulares, videojuegos y muchos otros dispositivos puedan procesar información.
+</p>
+
+<a href="#contenido" class="btn">Comenzar</a>
+
+</div>
+
+</header>
+
+<section id="contenido">
+
+<h2 class="titulo">¿Qué son?</h2>
+
+<div class="info">
+
+Las compuertas lógicas son circuitos electrónicos que reciben una o más entradas
+y producen una salida según reglas de la lógica booleana.
+
+Estas compuertas trabajan únicamente con dos valores:
+
+<ul style="margin-top:20px;margin-left:30px;">
+<li>0 = Falso o apagado.</li>
+<li>1 = Verdadero o encendido.</li>
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Tipos de Compuertas</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>AND</h3>
+<p>
+Solo produce una salida de 1 cuando todas las entradas son 1.
+</p>
+</div>
+
+<div class="card">
+<h3>OR</h3>
+<p>
+Produce una salida de 1 cuando al menos una entrada es 1.
+</p>
+</div>
+
+<div class="card">
+<h3>NOT</h3>
+<p>
+Invierte el valor de entrada. Si entra 1 sale 0, y viceversa.
+</p>
+</div>
+
+<div class="card">
+<h3>NAND</h3>
+<p>
+Es la compuerta AND invertida. Es una de las más utilizadas en electrónica.
+</p>
+</div>
+
+<div class="card">
+<h3>NOR</h3>
+<p>
+Es la compuerta OR invertida.
+</p>
+</div>
+
+<div class="card">
+<h3>XOR</h3>
+<p>
+La salida es 1 únicamente cuando las entradas son diferentes.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Tabla de Verdad</h2>
+
+<table>
+
+<tr>
+<th>Compuerta</th>
+<th>Condición</th>
+<th>Salida</th>
+</tr>
+
+<tr>
+<td>AND</td>
+<td>1 y 1</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>OR</td>
+<td>1 o 0</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>NOT</td>
+<td>Entrada 1</td>
+<td>0</td>
+</tr>
+
+<tr>
+<td>XOR</td>
+<td>Entradas diferentes</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>NAND</td>
+<td>AND invertida</td>
+<td>0 solo cuando ambas son 1</td>
+</tr>
+
+<tr>
+<td>NOR</td>
+<td>OR invertida</td>
+<td>1 solo cuando ambas son 0</td>
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Aplicaciones</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💻 Computadoras</h3>
+<p>Los procesadores utilizan millones de compuertas lógicas para realizar cálculos.</p>
+</div>
+
+<div class="card">
+<h3>📱 Celulares</h3>
+<p>Permiten procesar información y ejecutar aplicaciones.</p>
+</div>
+
+<div class="card">
+<h3>🎮 Consolas</h3>
+<p>Los videojuegos funcionan gracias a circuitos digitales basados en compuertas.</p>
+</div>
+
+<div class="card">
+<h3>🤖 Automatización</h3>
+<p>Se utilizan en robots, fábricas y sistemas inteligentes.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Conclusión</h2>
+
+<div class="info">
+
+Las compuertas lógicas son los bloques fundamentales de todos los dispositivos electrónicos modernos.
+Gracias a ellas es posible realizar operaciones matemáticas, almacenar datos y tomar decisiones dentro de los circuitos digitales.
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Compuertas Lógicas</h2>
+
+<p>Proyecto realizado en HTML y CSS.</p>
+
+</footer>
+
+</body>
+</html>
